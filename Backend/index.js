@@ -20,7 +20,7 @@ const io = new Server(server, {
     methods: ['GET', 'POST']
   }
 })
-mongoose.connect('mongodb+srv://Manikanta:Manikanta950@cluster0.cnqw0pm.mongodb.net/Users_emp?retryWrites=true&w=majority&appName=Cluster0').then(() => console.log("connetected"));
+mongoose.connect('mongodb+srv://Manikanta:Manikanta@cluster0.cnqw0pm.mongodb.net/trendy_hubs?retryWrites=true&w=majority').then(() => console.log("connetected"));
 // Games object to store gamestates with respective room ids
 
 app.get("/", (req, res) => {
